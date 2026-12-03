@@ -14,8 +14,8 @@ const LEVELS = [
     number: "02",
     title: "Technician",
     description: "Develop verified skills across multiple trades and perform work to Tamay standards.",
-    image: "/construction/kitchen-renovations.png",
-    objectPosition: "object-[50%_45%]",
+    image: "/careers/technician-skilled-work.jpg",
+    objectPosition: "object-[50%_35%]",
     icon: "tools" as const,
   },
   {
