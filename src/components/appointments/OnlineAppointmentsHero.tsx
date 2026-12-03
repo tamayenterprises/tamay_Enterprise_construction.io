@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const HERO_IMAGE_SRC = "/reviews/reviews-hero-consultation.jpg";
+const HERO_IMAGE_SRC = "/appointments/online-appointments-hero-consultation.jpg";
 
 const TRUST_ITEMS = [
   {
@@ -84,7 +84,7 @@ export function OnlineAppointmentsHero() {
             src={HERO_IMAGE_SRC}
             alt=""
             fill
-            className="object-cover object-[58%_32%] [@media(min-width:48rem)_and_(min-aspect-ratio:1/1)]:object-[62%_40%]"
+            className="object-cover object-[50%_42%] [@media(min-width:48rem)_and_(min-aspect-ratio:1/1)]:object-[55%_45%]"
             sizes="(max-width: 768px) 100vw, 56vw"
             priority
           />
