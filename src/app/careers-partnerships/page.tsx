@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CareersHero } from "@/components/careers/CareersHero";
+import { CareersPathSection } from "@/components/careers/CareersPathSection";
 import { SiteContactSection } from "@/components/ui/SiteContactSection";
 import { CareerRoleCard } from "@/components/careers/CareerRoleCard";
 import { CareersJoinFloat } from "@/components/careers/CareersJoinFloat";
@@ -10,6 +11,11 @@ import { CAREERS_ABOUT_IMAGES } from "@/lib/careerImages";
 import { getResolvedSiteMedia, mediaSrc } from "@/lib/siteImages";
 import { buildSocialMetadata } from "@/lib/socialMetadata";
 import { SiteText } from "@/components/copy/SiteText";
+
+/** Sales + Partnerships remain; technical employee role cards superseded by Your Path at Tamay. */
+const REMAINING_OPPORTUNITY_GROUPS = CAREER_ROLE_GROUPS.filter(
+  (group) => group.id === "subcontractor-partnerships" || group.id === "sales-growth",
+);
 
 export const metadata: Metadata = buildSocialMetadata("careers");
 
@@ -95,11 +101,13 @@ export default async function CareersPage() {
         </div>
       </section>
 
-      <section id="career-paths" className="py-14 bg-gray-50 px-4 scroll-mt-24">
+      <CareersPathSection />
+
+      <section className="py-14 bg-gray-50 px-4">
         <div className="max-w-6xl mx-auto">
           <SectionHeading copyKey="careers.roles" title="Careers & Partnerships Opportunities" />
-          <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-            {CAREER_ROLE_GROUPS.map((group) => (
+          <div className="mt-10 grid sm:grid-cols-2 gap-6 lg:gap-8 max-w-4xl mx-auto">
+            {REMAINING_OPPORTUNITY_GROUPS.map((group) => (
               <div
                 key={group.id}
                 id={group.id === "subcontractor-partnerships" ? "partnerships" : undefined}
