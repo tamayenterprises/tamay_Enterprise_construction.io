@@ -119,6 +119,43 @@ export function CareersPartnershipsSection() {
             Apply as a Partner
           </a>
         </div>
+
+        <div className="mt-10 sm:mt-12 mx-auto max-w-2xl border-t border-tamay-accent/25 pt-8 sm:pt-10">
+          <div className="rounded-2xl border border-white/10 bg-white/[0.04] px-5 py-6 sm:px-8 sm:py-7 text-center">
+            <div className="flex justify-center" aria-hidden>
+              <svg className="h-5 w-5 text-tamay-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={1.5}
+                  d="M12 3l8 4v6c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7l8-4z"
+                />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <p className="mt-3 text-[10px] sm:text-[11px] font-semibold tracking-[0.22em] uppercase text-tamay-accent">
+              Already in the Onboarding Process?
+            </p>
+            <h3 className="mt-2.5 font-heading text-[1.15rem] sm:text-[1.3rem] font-semibold leading-snug text-[#faf8f5]">
+              Already Spoke With Our Team?
+            </h3>
+            <p className="mt-2.5 mx-auto max-w-md text-[14px] sm:text-[15px] text-white/65 leading-relaxed">
+              If you’ve been invited to join Tamay’s partner network, continue your onboarding through our Partner
+              Management System.
+            </p>
+            <a
+              href="https://tamay-enterprises-management-system.vercel.app/sign-in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex min-h-11 items-center justify-center border border-white/70 px-6 py-3 text-sm font-bold tracking-wide text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              Continue Partner Onboarding →
+            </a>
+            <p className="mt-3.5 text-[12px] sm:text-[13px] text-white/45 leading-relaxed">
+              For invited or approved partners continuing registration, documentation, or onboarding.
+            </p>
+          </div>
+        </div>
       </div>
     </section>
   );
