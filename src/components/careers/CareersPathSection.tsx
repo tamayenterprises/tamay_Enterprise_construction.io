@@ -30,8 +30,8 @@ const LEVELS = [
     number: "04",
     title: "Instructor",
     description: "Train, evaluate, and help develop the next generation of Tamay professionals.",
-    image: "/appointments/online-appointments-hero-consultation.jpg",
-    objectPosition: "object-[50%_42%]",
+    image: "/careers/instructor-training-coaching.jpg",
+    objectPosition: "object-[50%_35%]",
     icon: "teach" as const,
   },
 ] as const;
