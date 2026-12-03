@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AppointmentsHowItWorksSection } from "@/components/appointments/AppointmentsHowItWorksSection";
 import { ConsultationSelectionSection } from "@/components/appointments/ConsultationSelectionSection";
 import { OnlineAppointmentsHero } from "@/components/appointments/OnlineAppointmentsHero";
 import { SiteContactSection } from "@/components/ui/SiteContactSection";
@@ -12,6 +13,8 @@ export default function OnlineAppointmentsPage() {
       <OnlineAppointmentsHero />
 
       <ConsultationSelectionSection />
+
+      <AppointmentsHowItWorksSection />
 
       <SiteContactSection />
     </>
