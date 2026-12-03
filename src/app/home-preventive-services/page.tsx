@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PreventiveServicesHero } from "@/components/preventive/PreventiveServicesHero";
+import { PreventionFirstSection } from "@/components/preventive/PreventionFirstSection";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SiteContactSection } from "@/components/ui/SiteContactSection";
 import { Button } from "@/components/ui/Button";
@@ -12,15 +13,6 @@ import { appointmentScheduleHref } from "@/lib/onlineAppointments";
 const PREVENTIVE_SCHEDULE_HREF = appointmentScheduleHref("prevention-services");
 
 export const metadata: Metadata = buildSocialMetadata("preventive");
-
-const benefits = [
-  "Extend equipment lifespan",
-  "Prevent costly surprises",
-  "Improve energy efficiency",
-  "Improve communication clarity with insurance or warranty providers",
-  "Reduce seasonal system failures",
-  "Support responsible home maintenance",
-];
 
 type PreventiveService = {
   title: string;
@@ -223,38 +215,7 @@ export default function HomePreventiveServicesPage() {
     <>
       <PreventiveServicesHero />
 
-      <section id="about" className="py-14 max-w-6xl mx-auto px-4">
-        <SectionHeading copyKey="preventive.about" title="About This Program" />
-        <div className="grid md:grid-cols-2 gap-10 items-center -mt-2">
-          <div className="space-y-4 text-gray-600 leading-relaxed">
-            <SiteText k="preventive.about.body1" as="p" multiline>
-              Tamay Enterprises provides preventive home services that help homeowners stay prepared throughout every season. Our focus is on reducing unexpected issues, identifying early concerns, and supporting the long-term health of essential home systems.
-            </SiteText>
-            <SiteText k="preventive.about.body2" as="p" multiline>
-              This program is ideal for homeowners, real estate professionals, and organizations seeking reliable, preventive maintenance support.
-            </SiteText>
-          </div>
-          <PreventivePhoto
-            slot="preventiveServices.aboutConsultation"
-            alt="Tamay technician reviewing preventive maintenance with a homeowner in the kitchen"
-            className="aspect-[4/3]"
-          />
-        </div>
-      </section>
-
-      <section id="benefits" className="py-14 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <SectionHeading copyKey="preventive.benefits" title="Benefits of Preventive Home Services" />
-          <ol className="grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto -mt-2">
-            {benefits.map((b, i) => (
-              <li key={`preventive.benefits.item${i + 1}`} className="flex gap-3 text-gray-700 text-sm leading-relaxed">
-                <span className="font-bold text-tamay-primary shrink-0">{i + 1}.</span>
-                <SiteText k={`preventive.benefits.item${i + 1}`}>{b}</SiteText>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
+      <PreventionFirstSection />
 
       <section id="preventive-services" className="py-16 bg-gray-50 px-4 scroll-mt-24">
         <div className="max-w-6xl mx-auto">
