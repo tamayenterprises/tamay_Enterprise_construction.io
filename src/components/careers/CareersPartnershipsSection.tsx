@@ -141,7 +141,8 @@ export function CareersPartnershipsSection() {
             </h3>
             <p className="mt-2.5 mx-auto max-w-md text-[14px] sm:text-[15px] text-white/65 leading-relaxed">
               If you’ve been invited to join Tamay’s partner network, continue your onboarding through our Partner
-              Management System.
+              Management System{" "}
+              <span className="text-white/80">(please register as a Subcontractor — not as an Employee or Client)</span>.
             </p>
             <a
               href="https://tamay-enterprises-management-system.vercel.app/sign-in"
@@ -152,7 +153,8 @@ export function CareersPartnershipsSection() {
               Continue Partner Onboarding →
             </a>
             <p className="mt-3.5 text-[12px] sm:text-[13px] text-white/45 leading-relaxed">
-              For invited or approved partners continuing registration, documentation, or onboarding.
+              For invited or approved partners continuing registration, documentation, or onboarding. When you create
+              your account, choose <span className="text-white/65">Subcontractor</span> (not Employee or Client).
             </p>
           </div>
         </div>
