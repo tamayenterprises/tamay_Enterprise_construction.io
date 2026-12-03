@@ -6,8 +6,8 @@ const LEVELS = [
     title: "Junior Technician",
     description:
       "Learn the fundamentals, support the team, and build strong habits through supervised hands-on work.",
-    image: "/construction/construction-process.png",
-    objectPosition: "object-center",
+    image: "/careers/junior-technician-mentorship.jpg",
+    objectPosition: "object-[50%_30%]",
     icon: "hardhat" as const,
   },
   {
