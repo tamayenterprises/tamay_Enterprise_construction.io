@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
-import { HeroBanner } from "@/components/ui/HeroBanner";
+import { PreventiveServicesHero } from "@/components/preventive/PreventiveServicesHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SiteContactSection } from "@/components/ui/SiteContactSection";
 import { Button } from "@/components/ui/Button";
 import { ServiceAppointmentSection } from "@/components/appointments/ServiceAppointmentSection";
 import { SitePhoto } from "@/components/images/SitePhoto";
-import { getResolvedSiteMedia } from "@/lib/siteImages";
 import { buildSocialMetadata } from "@/lib/socialMetadata";
 import { SiteText } from "@/components/copy/SiteText";
+import { appointmentScheduleHref } from "@/lib/onlineAppointments";
 
-const PREVENTIVE_SCHEDULE_HREF = "/online-appointments/schedule?service=prevention-services#book";
+const PREVENTIVE_SCHEDULE_HREF = appointmentScheduleHref("prevention-services");
 
 export const metadata: Metadata = buildSocialMetadata("preventive");
 
@@ -218,20 +218,10 @@ function ServiceList({
   );
 }
 
-export default async function HomePreventiveServicesPage() {
-  const { images } = await getResolvedSiteMedia();
+export default function HomePreventiveServicesPage() {
   return (
     <>
-      <HeroBanner
-        image={images.preventiveServices.hero}
-        slotKey="preventiveServices.hero"
-        copyKey="preventive.hero"
-        tagline="Seasonal & year-round services"
-        title="Home Preventive Services Program"
-        subtitle="Designed to keep every home safe, efficient, and well-maintained."
-        cta={{ label: "Find out more", href: "#about" }}
-        height="medium"
-      />
+      <PreventiveServicesHero />
 
       <section id="about" className="py-14 max-w-6xl mx-auto px-4">
         <SectionHeading copyKey="preventive.about" title="About This Program" />
@@ -266,7 +256,7 @@ export default async function HomePreventiveServicesPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-gray-50 px-4">
+      <section id="preventive-services" className="py-16 bg-gray-50 px-4 scroll-mt-24">
         <div className="max-w-6xl mx-auto">
           <SectionHeading copyKey="preventive.services" title="Our Preventive Services" />
           <SiteText k="preventive.services.intro" as="p" className="text-gray-600 text-center leading-relaxed mb-12 -mt-2 max-w-3xl mx-auto" multiline>
