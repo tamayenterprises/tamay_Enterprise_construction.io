@@ -22,8 +22,8 @@ const LEVELS = [
     number: "03",
     title: "Lead Technician",
     description: "Take ownership in the field, help coordinate work, and lead by example.",
-    image: "/careers/careers-hero-team-plans.jpg",
-    objectPosition: "object-[50%_40%]",
+    image: "/careers/lead-technician-field-coordination.jpg",
+    objectPosition: "object-[50%_35%]",
     icon: "team" as const,
   },
   {
