@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { appointmentScheduleHref } from "@/lib/onlineAppointments";
 
-const HERO_IMAGE_SRC = "/home-preventive-services/about-consultation.png";
+const HERO_IMAGE_SRC = "/home-preventive-services/preventive-hero-homeowner-consultation.jpg";
 const PREVENTIVE_SCHEDULE_HREF = appointmentScheduleHref("prevention-services");
 
 const TRUST_ITEMS = [
@@ -95,7 +95,7 @@ export function PreventiveServicesHero() {
               src={HERO_IMAGE_SRC}
               alt=""
               fill
-              className="object-cover object-[62%_35%] [@media(min-width:48rem)_and_(min-aspect-ratio:1/1)]:object-[68%_38%]"
+              className="object-cover object-[55%_30%] [@media(min-width:48rem)_and_(min-aspect-ratio:1/1)]:object-[60%_32%]"
               sizes="(max-width: 768px) 100vw, 56vw"
               priority
             />
