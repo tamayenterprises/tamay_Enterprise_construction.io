@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const HERO_IMAGE_SRC = "/careers/careers-field-team.png";
+const HERO_IMAGE_SRC = "/careers/careers-hero-team-plans.jpg";
 
 const TRUST_ITEMS = [
   {
@@ -81,7 +81,7 @@ export function CareersHero() {
             src={HERO_IMAGE_SRC}
             alt=""
             fill
-            className="object-cover object-[42%_35%] [@media(min-width:48rem)_and_(min-aspect-ratio:1/1)]:object-[48%_40%]"
+            className="object-cover object-[50%_40%] [@media(min-width:48rem)_and_(min-aspect-ratio:1/1)]:object-[55%_42%]"
             sizes="(max-width: 768px) 100vw, 56vw"
             priority
           />
