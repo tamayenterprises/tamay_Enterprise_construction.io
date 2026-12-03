@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import { HeroBanner } from "@/components/ui/HeroBanner";
-import { SectionHeading } from "@/components/ui/SectionHeading";
-import { JoinTeamButton } from "@/components/careers/JoinTeamChoice";
+import { CareersHero } from "@/components/careers/CareersHero";
 import { SiteContactSection } from "@/components/ui/SiteContactSection";
 import { CareerRoleCard } from "@/components/careers/CareerRoleCard";
 import { CareersJoinFloat } from "@/components/careers/CareersJoinFloat";
 import { CareersAboutPhoto } from "@/components/careers/CareersAboutPhoto";
+import { SectionHeading } from "@/components/ui/SectionHeading";
 import { CAREER_ROLE_GROUPS } from "@/lib/careerRoles";
 import { CAREERS_ABOUT_IMAGES } from "@/lib/careerImages";
 import { getResolvedSiteMedia, mediaSrc } from "@/lib/siteImages";
@@ -18,30 +17,7 @@ export default async function CareersPage() {
   const media = await getResolvedSiteMedia();
   return (
     <>
-      <HeroBanner
-        image={mediaSrc(media, "careers.hero")}
-        slotKey="careers.hero"
-        copyKey="careers.hero"
-        title="Careers & Partnerships"
-        subtitle="Construction Jobs available"
-        height="medium"
-        imageFit="fill"
-        overlayClassName="bg-black/55"
-      />
-
-      <section className="py-14 max-w-4xl mx-auto px-4 text-center border-b border-gray-200">
-        <SectionHeading
-          copyKey="careers.intro"
-          eyebrow="Careers & Partnerships"
-          title="Construction Jobs & Trade Opportunities"
-          subtitle="We believe strong companies are built by strong people and strong relationships. We don't just hire for today, we build long-term careers, partnerships, and leadership opportunities for professionals who take pride in craftsmanship, communication, and growth."
-        />
-        <div className="mt-8 flex justify-center">
-          <JoinTeamButton variant="accent">
-            <SiteText k="careers.intro.cta">Join our team</SiteText>
-          </JoinTeamButton>
-        </div>
-      </section>
+      <CareersHero />
 
       <section className="py-14 px-4">
         <div className="max-w-5xl mx-auto">
@@ -119,12 +95,18 @@ export default async function CareersPage() {
         </div>
       </section>
 
-      <section className="py-14 bg-gray-50 px-4">
+      <section id="career-paths" className="py-14 bg-gray-50 px-4 scroll-mt-24">
         <div className="max-w-6xl mx-auto">
           <SectionHeading copyKey="careers.roles" title="Careers & Partnerships Opportunities" />
           <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
             {CAREER_ROLE_GROUPS.map((group) => (
-              <CareerRoleCard key={group.id} group={group} />
+              <div
+                key={group.id}
+                id={group.id === "subcontractor-partnerships" ? "partnerships" : undefined}
+                className={group.id === "subcontractor-partnerships" ? "scroll-mt-24" : undefined}
+              >
+                <CareerRoleCard group={group} />
+              </div>
             ))}
           </div>
         </div>
