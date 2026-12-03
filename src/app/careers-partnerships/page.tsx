@@ -4,7 +4,7 @@ import { CareersAtTamaySection } from "@/components/careers/CareersAtTamaySectio
 import { CareersPathSection } from "@/components/careers/CareersPathSection";
 import { CareersOpportunitiesSection } from "@/components/careers/CareersOpportunitiesSection";
 import { CareersPartnershipsSection } from "@/components/careers/CareersPartnershipsSection";
-import { SiteContactSection } from "@/components/ui/SiteContactSection";
+import { CareersFinalCTA } from "@/components/careers/CareersFinalCTA";
 import { CareersJoinFloat } from "@/components/careers/CareersJoinFloat";
 import { buildSocialMetadata } from "@/lib/socialMetadata";
 
@@ -23,7 +23,7 @@ export default function CareersPage() {
 
       <CareersPartnershipsSection />
 
-      <SiteContactSection />
+      <CareersFinalCTA />
 
       <CareersJoinFloat />
     </>
