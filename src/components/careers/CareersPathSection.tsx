@@ -189,6 +189,12 @@ export function CareersPathSection() {
             <p className="sm:hidden text-[13px] text-[#0b1628]/55 leading-snug">
               Instructor develops new Junior Technicians
             </p>
+            <a
+              href="/careers-partnerships/apply"
+              className="mt-5 inline-flex min-h-11 items-center justify-center bg-tamay-accent px-7 py-3 text-sm font-bold tracking-wide text-[#141c2b] transition-colors hover:bg-tamay-accent-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tamay-accent"
+            >
+              Join Our Team
+            </a>
           </div>
         </div>
       </div>
