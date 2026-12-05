@@ -18,8 +18,8 @@ const LOAD_MORE_MOBILE = 4;
 
 /** Curated diverse openers for mobile “All” — existing real videos only */
 const MOBILE_ALL_CURATED_IDS = [
+  "bathroom-transformation-guilford-0",
   "complete-basement-renovation-0",
-  "full-bathroom-renovation-0",
   "home-exterior-upgrade-fairfield-0",
   "full-home-lighting-0",
 ] as const;

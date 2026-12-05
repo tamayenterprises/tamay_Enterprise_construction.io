@@ -13,6 +13,11 @@ export const GALLERY_PROMOTION_VIDEO: ReviewVideoProject = {
  */
 export const GALLERY_VIDEO_PROJECTS: ReviewVideoProject[] = [
   {
+    id: "bathroom-transformation-guilford",
+    title: "Guilford, Connecticut Bathroom Transformation",
+    videos: ["75DIk0Gc5H0"],
+  },
+  {
     id: "complete-basement-renovation",
     title: "Complete basement Renovation",
     videos: ["8rvPhBm1mo8", "d90U6tv0JtU", "OLpVtJWZDdg"],
@@ -114,6 +119,7 @@ export type GalleryVideoFilter = (typeof GALLERY_VIDEO_FILTERS)[number];
 
 /** Explicit project → category map (every GALLERY_VIDEO_PROJECTS id must appear). */
 export const GALLERY_PROJECT_CATEGORY: Record<string, GalleryVideoCategory> = {
+  "bathroom-transformation-guilford": "Bathrooms",
   "complete-basement-renovation": "Whole-Home & Interior",
   "full-basement-transformation": "Whole-Home & Interior",
   "garage-restore-paint-west-haven": "Whole-Home & Interior",
@@ -136,9 +142,9 @@ export const GALLERY_PROJECT_CATEGORY: Record<string, GalleryVideoCategory> = {
  * Ensures category switches spotlight a strong video for that set.
  */
 export const GALLERY_FEATURED_BY_FILTER: Record<GalleryVideoFilter, string> = {
-  All: "complete-basement-renovation-0",
+  All: "bathroom-transformation-guilford-0",
   "Whole-Home & Interior": "complete-basement-renovation-0",
-  Bathrooms: "full-bathroom-renovation-0",
+  Bathrooms: "bathroom-transformation-guilford-0",
   "Exterior & Property": "home-exterior-upgrade-fairfield-0",
   "Specialty & Systems": "full-home-lighting-0",
   Commercial: "ada-bathroom-construction-0",
