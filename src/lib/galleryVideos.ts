@@ -14,7 +14,7 @@ export const GALLERY_PROMOTION_VIDEO: ReviewVideoProject = {
 export const GALLERY_VIDEO_PROJECTS: ReviewVideoProject[] = [
   {
     id: "bathroom-transformation-guilford",
-    title: "Guilford, Connecticut Bathroom Transformation",
+    title: "Bathroom Transformation",
     videos: ["75DIk0Gc5H0"],
   },
   {
