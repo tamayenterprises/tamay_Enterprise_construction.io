@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PreventiveServicesHero } from "@/components/preventive/PreventiveServicesHero";
 import { PreventionFirstSection } from "@/components/preventive/PreventionFirstSection";
 import { PreventiveServicesAccordionSection } from "@/components/preventive/PreventiveServicesAccordionSection";
+import { PreventiveHowItWorksSection } from "@/components/preventive/PreventiveHowItWorksSection";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SiteContactSection } from "@/components/ui/SiteContactSection";
 import { ServiceAppointmentSection } from "@/components/appointments/ServiceAppointmentSection";
@@ -50,6 +51,8 @@ export default function HomePreventiveServicesPage() {
       <PreventionFirstSection />
 
       <PreventiveServicesAccordionSection />
+
+      <PreventiveHowItWorksSection />
 
       <section className="py-14 bg-tamay-primary text-white px-4">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
